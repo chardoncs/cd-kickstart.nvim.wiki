@@ -8,4 +8,4 @@ I don't know you guys, but I always find out that
 
 ## Solution
 
-I split the necessary plugins from the optional, and wrote a script (currently in Python) to help put the things together. When you need some more specialized plugins for your needs, you can tell the script to bring those in, in the beginning.
+I split the necessary plugins from the optional, and wrote a script (currently in Python) to help put the things together. When you need some more specialized plugins for your needs, you can tell the script to bring them in at the beginning.
