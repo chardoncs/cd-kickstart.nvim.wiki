@@ -15,4 +15,4 @@ I split the necessary plugins from the optional, and wrote a script (currently i
 ## Q: Why a Python installation script?
 
 1. Python 3 is widely available across POSIX systems, like Linux and MacOS.
-2. Feature-rich standard library. If you have checked the installation script, you will see it relying on multiple modules from the standard library.
+2. Python's standard library is batteries included. No reinventing wheels in the script.
